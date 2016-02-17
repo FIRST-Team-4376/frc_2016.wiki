@@ -1,6 +1,6 @@
 DRIVE
--left track: 2 motors; PWM 0; Talon
--right track: 2 motors; PWM 1; Talon
+-left track: 2 motors; PWM 0; Talon PWM 0
+-right track: 2 motors; PWM 1; Talon PWM 1
 
 SHOOTER
 - left wheel: 1 motor; needs to spin in/out; Talon SRX
