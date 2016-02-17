@@ -5,7 +5,7 @@ DRIVE
 SHOOTER
 - left wheel: 1 motor; needs to spin in/out; Talon SRX
 - right wheel: 1 motor; needs to spin in/out; Talon SRX
-- pusher: pneumatic cylinder; toggle in/out
+- pusher: pneumatic cylinder; toggle in/out; Double Solenoid
 - angling: not sure on motor yet; will include encoder
 
 MEASURING TAPE LIFTER
