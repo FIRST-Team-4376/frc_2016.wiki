@@ -1,20 +1,19 @@
 DRIVE
--left track: 2 motors; PWM 0; Talon PWM 0
--right track: 2 motors; PWM 1; Talon PWM 1
+- left track: 2 motors; Talon PWM 0
+- right track: 2 motors; Talon PWM 1
 
 SHOOTER
-- left wheel: 1 motor; needs to spin in/out; Talon SRX
-- right wheel: 1 motor; needs to spin in/out; Talon SRX
-- pusher: pneumatic cylinder; toggle in/out; Double Solenoid
-- angling: not sure on motor yet; will include encoder
+- left wheel: spins in/out; Talon SRX 2
+- right wheel: spins in/out; Talon SRX 4
+- pusher: pneumatic cylinder; toggles in/out; Double Solenoid
+- angling: moves up/down; TalonSRX 3
+- encoder for angle of shooter; 270 degrees = 3/4 rotation
 
 MEASURING TAPE LIFTER
-- extend/retract: 1 motor (I think); Victor
-- angling: using counts on an encoder; needs presets and manual operation
-     Presets:
-     a.) bottom limit
-     b.) top limit
-     c.) Portcullis
-     d.) teeter-totter (4 moving pieces)
+- extend/retract: 1 motor; Victor PWM 2
+
+PORTCULLIS LIFTER
+- toggle in/out; Double Solenoid
 
 CAMERA
+- lifecam
