@@ -1,5 +1,3 @@
-Camera
-
 Tape Measure
 - limit switch at bottom
 - air brake
