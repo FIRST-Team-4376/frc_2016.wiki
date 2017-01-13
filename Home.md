@@ -1,3 +1,6 @@
+### How to install Eclipse for Java/C++ and the FIRST libraries
+https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java
+
 ### Petoskey Paladins FRC Github
 https://github.com/petoskeypaladins
 
