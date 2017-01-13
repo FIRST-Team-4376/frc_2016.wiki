@@ -9,3 +9,7 @@ https://www.reddit.com/r/FRC/comments/2vm221/attaching_a_usb_webcam_with_java_co
 
 ### 2017 Game Manual
 https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf
+
+
+### Unresolved Inclusion Error
+http://www3.ntu.edu.sg/home/ehchua/programming/howto/EclipseCpp_HowTo.html
