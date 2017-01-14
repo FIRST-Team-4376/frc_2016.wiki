@@ -1,3 +1,6 @@
+### Vision Tracking
+https://github.com/FIRST-Team-4376/frc_2016/wiki/Vision-Tracking
+
 ### How to install Eclipse for Java/C++ and the FIRST libraries
 https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java
 
